@@ -1,5 +1,7 @@
 # 🔐 Auditoria de Autenticação com Kali Linux e Medusa
 
+Projeto prático de Segurança da Informação desenvolvido durante o Bootcamp Santander, na plataforma DIO, com foco em auditoria de autenticação, simulação controlada de ataques de força bruta e análise de medidas de proteção.
+
 ## 📌 Sobre o projeto
 
 Este projeto apresenta a implementação de um laboratório controlado de cibersegurança para estudar reconhecimento de serviços e auditoria de autenticação utilizando Kali Linux, Metasploitable 2, Nmap e Medusa.
