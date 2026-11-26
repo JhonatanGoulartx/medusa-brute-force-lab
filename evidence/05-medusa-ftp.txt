@@ -1,0 +1,17 @@
+AUDITORIA FTP - MEDUSA
+
+Alvo: 127.0.0.1
+Porta local: 2121
+Usuário testado: msfadmin
+Módulo: FTP
+Wordlist: wordlists/senhas-ftp.txt
+
+RESULTADO:
+
+ACCOUNT FOUND: [ftp] Host: 127.0.0.1 User: msfadmin Password: msfadmin [SUCCESS]
+
+Conclusão:
+O Medusa identificou uma combinação válida de autenticação
+no serviço FTP da máquina de laboratório.
+
+Ambiente: laboratório virtual controlado.

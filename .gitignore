@@ -1,0 +1,21 @@
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Configurações e segredos
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+cookies.txt

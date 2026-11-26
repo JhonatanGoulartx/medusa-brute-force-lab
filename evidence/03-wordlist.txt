@@ -1,0 +1,10 @@
+Auditoria da wordlist
+
+Quantidade: 101 senhas não vazias.
+Arquivo: wordlists/senhas-ftp.txt
+
+Últimas cinco entradas:
+123456
+password
+admin123
+msfadmin

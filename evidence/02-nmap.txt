@@ -1,0 +1,13 @@
+# Nmap 7.93 scan initiated Thu Nov 26 10:22:32 2026 as: nmap -Pn -sT -sV -p 2121,8080,1445,1139 -oN evidence/02-nmap.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00029s latency).
+
+PORT     STATE SERVICE     VERSION
+1139/tcp open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+1445/tcp open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+2121/tcp open  ftp         vsftpd 2.3.4
+8080/tcp open  http        Apache httpd 2.2.8 ((Ubuntu) DAV/2)
+Service Info: OS: Unix
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Nov 26 10:23:26 2026 -- 1 IP address (1 host up) scanned in 54.03 seconds
